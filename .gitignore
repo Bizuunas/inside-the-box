@@ -1,0 +1,17 @@
+# Godot editor cache and generated files
+.godot/
+*.translation
+/android/
+templates/
+
+# Export / build output
+export/
+build/
+*.exe
+*.pck
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
